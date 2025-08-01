@@ -1,0 +1,121 @@
+{% extends 'admin/admin_base.html' %}
+
+{% block title %}Manage Staff Add-ons{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <h1 class="mb-4">Manage Staff Add-ons</h1>
+    
+    <div class="row">
+        <!-- Add/Edit Staff Add-on Form -->
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">Add Staff Add-on</h5>
+                </div>
+                <div class="card-body">
+                    <form method="POST" action="{{ url_for('admin_staff_addons') }}">
+                        <div class="form-group mb-3">
+                            <label for="staff_id">Staff Member</label>
+                            <select class="form-control" id="staff_id" name="staff_id" required>
+                                <option value="">Select Staff Member</option>
+                                {% for staff in staff_members %}
+                                <option value="{{ staff.id }}">{{ staff.first_name }} {{ staff.last_name }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <div class="form-group mb-3">
+                            <label for="service_id">Add-on Service</label>
+                            <select class="form-control" id="service_id" name="service_id" required>
+                                <option value="">Select Service</option>
+                                {% for service in services %}
+                                <option value="{{ service.id }}">{{ service.name }} ({{ service.category }})</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <div class="form-group mb-3">
+                            <label for="price">Price ($)</label>
+                            <input type="number" class="form-control" id="price" name="price" step="0.01" min="0" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Save Add-on</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Staff Add-ons List -->
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">Current Staff Add-ons</h5>
+                </div>
+                <div class="card-body">
+                    {% if staff_addons %}
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Staff Member</th>
+                                    <th>Add-on Service</th>
+                                    <th>Price</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for addon in staff_addons %}
+                                <tr>
+                                    <td>{{ addon.staff_name }}</td>
+                                    <td>{{ addon.service_name }}</td>
+                                    <td>${{ addon.price }}</td>
+                                    <td>
+                                        <button class="btn btn-sm btn-primary edit-addon" 
+                                                data-id="{{ addon.id }}"
+                                                data-staff-id="{{ addon.staff_id }}"
+                                                data-service-id="{{ addon.service_id }}"
+                                                data-price="{{ addon.price }}">
+                                            Edit
+                                        </button>
+                                        <a href="{{ url_for('delete_staff_addon', addon_id=addon.id) }}" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure you want to delete this add-on?')">Delete</a>
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                    {% else %}
+                    <div class="alert alert-info">No staff add-ons found. Add your first one using the form.</div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Handle edit button clicks
+        document.querySelectorAll('.edit-addon').forEach(button => {
+            button.addEventListener('click', function() {
+                const staffId = this.getAttribute('data-staff-id');
+                const serviceId = this.getAttribute('data-service-id');
+                const price = this.getAttribute('data-price');
+                
+                // Set form values
+                document.getElementById('staff_id').value = staffId;
+                document.getElementById('service_id').value = serviceId;
+                document.getElementById('price').value = price;
+                
+                // Change button text
+                document.querySelector('button[type="submit"]').textContent = 'Update Add-on';
+                
+                // Scroll to form
+                document.querySelector('.card-header h5').textContent = 'Edit Staff Add-on';
+                document.querySelector('.card').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    });
+</script>
+{% endblock %}

@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block title %}{{ category }} Services - Sucu{% endblock %}
+
+{% block content %}
+<div class="mb-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="{{ url_for('home') }}">Home</a></li>
+            <li class="breadcrumb-item active">{{ category }}</li>
+        </ol>
+    </nav>
+    <h1 class="display-5">{{ category }} Services</h1>
+    <p class="lead">Choose from our selection of premium {{ category.lower() }} services</p>
+</div>
+
+<div class="row g-4">
+    {% for service in services %}
+    <div class="col-md-6 col-lg-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="card-title mb-0">{{ service.name }}</h5>
+                    <div class="text-end">
+                        <span class="badge" style="background-color: var(--primary-color); color: var(--secondary-color);">
+                            R{{ "%.2f"|format(service.get_discounted_price()) }}
+                        </span>
+                        <div class="text-danger fw-bold" style="font-size: 0.8em;">SAVE 30%</div>
+                    </div>
+                </div>
+                <p class="card-text text-muted">
+                    <i class="far fa-clock me-2"></i>{{ service.duration|format_duration }}
+                </p>
+                <p class="card-text">
+                    {% if service.category == 'Lash Extensions' %}
+                        {% if service.name == 'Classic (Natural Set)' %}
+                            A classic eyelash set is a type of lash extension style where one individual extension is applied to one natural lash. It's the most natural-looking option and is perfect for enhancing length and subtle fullness without being too dramatic.
+                        {% elif service.name == 'Light Volume Set' %}
+                            A light volume lash set is a type of eyelash extension style that gives a soft, fluffy, and natural-looking enhancement.
+                        {% elif service.name == 'Volume Set (Most popular)' %}
+                            A Volume set creates a fuller, fluffier, and more dramatic look compared to classic lashes. Most popular.
+                        {% elif service.name == 'Mega Volume Set' %}
+                            Mega volume eyelashes are a type of eyelash extension style known for being ultra-dramatic, dense, and fluffy. They're perfect for clients who want bold, high-impact lashes.
+                        {% elif service.name == 'Wet Set' %}
+                            Wet set is a styling technique where the lashes appear clumped, glossy, and defined, as if they're wet — but without actually being wet. It's a popular look for lash extensions and strip lashes.
+                        {% elif service.name == 'Glamorous Set' %}
+                            Glamorous set adds depth and drama to the eyes. Perfect for photoshoots, nights out, or bold everyday looks. Mimics popular Kim K or strip lash styles.
+                        {% elif service.name == 'Model Lash Set' %}
+                            Must be comfortable with taking content for social media use! Any lash set for discounted price.
+                        {% else %}
+                            Experience our premium lash extension service with professional application and stunning results.
+                        {% endif %}
+                    {% else %}
+                        Experience our premium {{ service.name.lower() }} service.
+                    {% endif %}
+                </p>
+                <a href="{{ url_for('booking', service_id=service.id) }}" class="btn btn-primary w-100">
+                    Book Now <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    {% else %}
+    <div class="col-12">
+        <div class="alert alert-info">
+            <i class="fas fa-info-circle me-2"></i>
+            No services available in this category at the moment.
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<style>
+.card-text.text-muted {
+    color: var(--primary-color) !important;
+    opacity: 0.8;
+}
+.badge {
+    font-weight: 500;
+    padding: 0.5em 0.75em;
+}
+</style>
+{% endblock %} 

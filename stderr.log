@@ -1,0 +1,1055 @@
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1146096 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1146232 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1147105 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1147236 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1153134 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1153537 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1157100 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1157529 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1159780 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1159948 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1166741] Child process with pid: 1166863 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1171378 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1172207 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1178220 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1179356 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1181934 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1182281 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1229980 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1231223 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1279195 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1146003] Child process with pid: 1279370 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1508792] Child process with pid: 1508934 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/sucu/myapp/passenger_wsgi.py", line 7, in <module>
+    os.execl(INTERP, INTERP, *sys.argv)
+  File "/opt/alt/python39/lib64/python3.9/os.py", line 542, in execl
+    execv(file, args)
+FileNotFoundError: [Errno 2] No such file or directory
+[UID:5924][1508792] Child process with pid: 1509098 was killed by signal: 15, core dumped: no
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sucu/myapp/passenger_wsgi.py'
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sucu/myapp/passenger_wsgi.py'
+[UID:5924][1703273] Child process with pid: 1703388 was killed by signal: 15, core dumped: no
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sucu/myapp/passenger_wsgi.py'
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sucu/myapp/passenger_wsgi.py'
+[UID:5924][1704735] Child process with pid: 1704856 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+[UID:5924][3732017] Child process with pid: 3732259 was killed by signal: 15, core dumped: no
+[UID:5924][3732017] Child process with pid: 3754451 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+OSError: LSAPI: File error
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+[UID:5924][2016680] Child process with pid: 2054346 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][1007307] Child process with pid: 1007370 was killed by signal: 15, core dumped: no
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+[UID:5924][2376181] Child process with pid: 2376254 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][1475668] Child process with pid: 1625590 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][561924] Child process with pid: 562228 was killed by signal: 15, core dumped: no
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+[UID:5924][1031861] Child process with pid: 1031897 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][4049214] Child process with pid: 4143670 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+[UID:5924][821142] Child process with pid: 821189 was killed by signal: 15, core dumped: no
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+[UID:5924][4010116] Child process with pid: 4010163 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+[UID:5924][105769] Child process with pid: 106057 was killed by signal: 15, core dumped: no
+[UID:5924][221115] Child process with pid: 221169 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][1560306] Child process with pid: 1560700 was killed by signal: 15, core dumped: no
+[UID:5924][1560306] Child process with pid: 1564099 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][3780393] Child process with pid: 3780637 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kgolaganooratile23@gmail.com', 'Oratile', 'Morake', '0715736261', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 802, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kgolaganooratile23@gmail.com', 'Oratile', 'Morake', '0715736261', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kgolaganooratile23@gmail.com', 'Oratile', 'Morake', '0715736291', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 802, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kgolaganooratile23@gmail.com', 'Oratile', 'Morake', '0715736291', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kgolaganooratile23@gmail.com', 'Oratile', 'Morake', '0715736291', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 802, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kgolaganooratile23@gmail.com', 'Oratile', 'Morake', '0715736291', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][4145527] Child process with pid: 4145605 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kyeswafatima@gmail.com', 'Fatimah', 'Kyeswa', '0734299896', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 802, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kyeswafatima@gmail.com', 'Fatimah', 'Kyeswa', '0734299896', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kyeswafatima@gmail.com', 'Fatimah', 'Kyeswa', '0734299896', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 802, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('kyeswafatima@gmail.com', 'Fatimah', 'Kyeswa', '0734299896', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+[UID:5924][3838252] Child process with pid: 3890455 was killed by signal: 15, core dumped: no
+[UID:5924][646575] Child process with pid: 646853 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+OSError: LSAPI: File error
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][1005711] Child process with pid: 1005785 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+OSError: LSAPI: File error
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+OSError: LSAPI: File error
+[UID:5924][2361754] Child process with pid: 2402737 was killed by signal: 15, core dumped: no
+[UID:5924][2361754] Child process with pid: 2412866 was killed by signal: 15, core dumped: no
+[UID:5924][2361754] Child process with pid: 2414266 was killed by signal: 15, core dumped: no
+[UID:5924][2361754] Child process with pid: 2415268 was killed by signal: 15, core dumped: no
+OSError: LSAPI: File error
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][3117656] Child process with pid: 3117883 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+[UID:5924][3350716] Child process with pid: 3350770 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+OSError: LSAPI: File error
+OSError: LSAPI: File error
+OSError: LSAPI: File error
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][3855771] Child process with pid: 3855823 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('avelandamase2@gmail.com', 'Avela', 'Ndamase', '0767366181', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 802, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('avelandamase2@gmail.com', 'Avela', 'Ndamase', '0767366181', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('avelandamase2@gmail.com', 'Avela', 'Ndamase', '0767366181', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 802, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('avelandamase2@gmail.com', 'Avela', 'Ndamase', '0767366181', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+[UID:5924][281063] Child process with pid: 281107 was killed by signal: 15, core dumped: no
+[UID:5924][1060097] Child process with pid: 1060147 was killed by signal: 15, core dumped: no
+[UID:5924][1060097] Child process with pid: 1071469 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+OSError: LSAPI: File error
+OSError: LSAPI: File error
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('thembeka@live.co.za', 'Thembeka', 'Sibanyoni', '0826161350', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 802, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO user (email, first_name, last_name, phone, password, is_admin) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: ('thembeka@live.co.za', 'Thembeka', 'Sibanyoni', '0826161350', None, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Error creating booking: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO booking (user_id, service_id, staff_id, date, start_time, end_time, status, notes, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (9, 1, '1', '2025-07-18', '09:30:00.000000', '11:15:00.000000', 'pending', '', '2025-07-18 13:39:17.226672')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Error type: <class 'sqlalchemy.exc.OperationalError'>
+Traceback: Traceback (most recent call last):
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "app.py", line 828, in booking
+    db.session.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/scoping.py", line 597, in commit
+    return self._proxied.commit()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4296, in flush
+    self._flush(objects)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4432, in _flush
+    transaction.rollback(_capture_exception=True)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/session.py", line 4392, in _flush
+    flush_context.execute()
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1408, in execute
+    return meth(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/sql/elements.py", line 513, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1630, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1839, in _execute_context
+    return self._exec_single_context(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1979, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 2335, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/base.py", line 1960, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/sucu/virtualenv/myapp/3.9/lib64/python3.9/site-packages/sqlalchemy/engine/default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO booking (user_id, service_id, staff_id, date, start_time, end_time, status, notes, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (9, 1, '1', '2025-07-18', '09:30:00.000000', '11:15:00.000000', 'pending', '', '2025-07-18 13:39:17.226672')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][3614831] Child process with pid: 3705806 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Refills (from URL: Lash%20Refills): ['Classic Refill', 'Light Volume Refill', 'Volume Set Refill', 'Mega Volume Refill', 'Wet Set Refill', 'Glamorous refill']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][3218392] Child process with pid: 3218436 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+[UID:5924][263211] Child process with pid: 274287 was killed by signal: 15, core dumped: no
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Hair Installations (from URL: Hair%20Installations): ['Wig Installation', 'Hair Installation & Styling', 'Wig Customizing', 'Hair Treatment', 'Wig Making']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Eyebrows (from URL: Eyebrows): ['Brow Lamination + Tint', 'Brow Tint', 'Brow Lamination', 'Brows Clean Up']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']
+Services for category Lash Extensions (from URL: Lash%20Extensions): ['Classic (Natural Set)', 'Light Volume Set', 'Volume Set (Most popular)', 'Mega Volume Set', 'Wet Set', 'Glamorous Set', 'Model Sets']

@@ -1,0 +1,155 @@
+{% extends "base.html" %}
+
+{% block title %}Payment Details - Beauty Salon{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-body">
+                    <h2 class="card-title text-center mb-4">Payment Details</h2>
+                    
+                    <!-- Reference Number -->
+                    <div class="alert alert-info mb-4">
+                        <h4 class="alert-heading">Your Reference Number</h4>
+                        <p class="display-4 text-center mb-0">{{ reference_number }}</p>
+                        <small class="text-muted">Please keep this number for your records</small>
+                    </div>
+
+                    <!-- Payment Instructions -->
+                    <div class="mb-4">
+                        <h5>Payment Instructions</h5>
+                        <h6 style="color: rgb(255, 254, 255);">Booking Fee: R300</h6>
+                        <ol class="list-group list-group-numbered mb-4">
+                            <li class="list-group-item">Use the reference number above when making your payment</li>
+                            <li class="list-group-item">Make your payment within 24 hours to secure your booking</li>
+                            <li class="list-group-item">Send proof of payment to our email: bookings@sucu.co.za</li>
+                            <li class="list-group-item">Your booking will be confirmed once payment is verified</li>
+                        </ol>
+                    </div>
+
+                    <!-- Banking Details -->
+                    <div class="mb-4">
+                        <h5>Banking Details</h5>
+                        <div class="table-responsive">
+                            <table class="table table-bordered">
+                                <tbody>
+                                    <tr>
+                                        <th>Bank Name</th>
+                                        <td>FNB</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Account Name</th>
+                                        <td>The Treat by Chanail</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Account Number</th>
+                                        <td>6286 1713 868</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Booking Summary -->
+                    <div class="mb-4">
+                        <h5>Booking Summary</h5>
+                        <div class="table-responsive">
+                            <table class="table">
+                                <tbody>
+                                    <tr>
+                                        <th>Service</th>
+                                        <td>{{ booking.service.name }}</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Date</th>
+                                        <td>{{ booking.date.strftime('%B %d, %Y') }}</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Time</th>
+                                        <td>{{ booking.start_time.strftime('%I:%M %p') }} - {{ booking.end_time.strftime('%I:%M %p') }}</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Staff</th>
+                                        <td>{{ booking.staff_member.name }}</td>
+                                    </tr>
+                                    
+                                    <!-- Add-on Services, if any -->
+                                    {% if booking.booking_addons %}
+                                    <tr>
+                                        <th>Add-on Services</th>
+                                        <td>
+                                            <ul class="list-unstyled">
+                                                {% for addon in booking.booking_addons %}
+                                                <li>
+                                                    <div class="d-flex justify-content-between">
+                                                        <span>{{ addon.service.name }}</span>
+                                                        <span>R{{ "%.2f"|format(addon.price) }}</span>
+                                                    </div>
+                                                </li>
+                                                {% endfor %}
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    {% endif %}
+                                    
+                                    <!-- Main service price -->
+                                    <tr>
+                                        <th>Service Price</th>
+                                        <td>
+                                            {% set staff_service = staff_service|default(none) %}
+                                            {% if staff_service %}
+                                                R{{ "%.2f"|format(staff_service.get_discounted_price()) }}
+                                                <span class="fw-bold" style="color: purple;">SAVE 30%</span>
+                                            {% else %}
+                                                {% for ss in booking.staff_member.staff_services %}
+                                                    {% if ss.service_id == booking.service_id %}
+                                                        R{{ "%.2f"|format(ss.get_discounted_price()) }}
+                                                        <span class="fw-bold" style="color: purple;">SAVE 30%</span>
+                                                    {% endif %}
+                                                {% endfor %}
+                                            {% endif %}
+                                        </td>
+                                    </tr>
+                                    
+                                    <!-- Total Amount Due -->
+                                    <tr>
+                                        <th>Total Amount Due</th>
+                                        <td class="h4 mb-0">
+                                            R{{ "%.2f"|format(booking.get_total_price()) }}
+                                            <span class="fw-bold" style="color: purple;">SAVE 30%</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="text-center">
+                        <a href="{{ url_for('home') }}" class="btn btn-primary">Return to Home</a>
+                        <button class="btn btn-outline-primary" onclick="window.print()">
+                            <i class="fas fa-print me-2"></i>Print Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+@media print {
+    .btn {
+        display: none;
+    }
+    .card {
+        border: none !important;
+    }
+    .alert {
+        border: 1px solid #ccc !important;
+    }
+}
+</style>
+{% endblock %} 

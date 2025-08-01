@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #f8f9fa;
+            margin-bottom: 20px;
+        }
+        .details {
+            background-color: #fff;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .reference {
+            background-color: #e9ecef;
+            padding: 15px;
+            text-align: center;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 12px;
+            color: #666;
+        }
+        .price-breakdown {
+            margin: 15px 0;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            margin: 5px 0;
+        }
+        .total-price {
+            font-weight: bold;
+            border-top: 1px solid #ddd;
+            margin-top: 10px;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>New Booking Received</h1>
+        </div>
+        
+        <p>A new booking has been received and is pending payment confirmation.</p>
+        
+        <div class="reference">
+            <h3>Reference Number</h3>
+            <p style="font-size: 24px; font-weight: bold;">{{ reference_number }}</p>
+        </div>
+
+        <div class="details">
+            <h3>Client Information</h3>
+            <p><strong>Name:</strong> {{ client_name }}</p>
+            <p><strong>Email:</strong> {{ client_email }}</p>
+            <p><strong>Phone:</strong> {{ client_phone }}</p>
+        </div>
+
+        <div class="details">
+            <h3>Booking Details</h3>
+            <p><strong>Service:</strong> {{ service.name }}</p>
+            <p><strong>Date:</strong> {{ booking.date.strftime('%B %d, %Y') }}</p>
+            <p><strong>Time:</strong> {{ booking.start_time.strftime('%I:%M %p') }} - {{ booking.end_time.strftime('%I:%M %p') }}</p>
+            <p><strong>Staff:</strong> {{ staff_member.name }}</p>
+            {% if booking.notes %}
+            <p><strong>Notes:</strong> {{ booking.notes }}</p>
+            {% endif %}
+        </div>
+
+        <div class="details">
+            <h3>Payment Status</h3>
+            <p>The booking is currently pending payment. Please verify the payment when received and update the booking status accordingly.</p>
+            
+            <div class="price-breakdown">
+                <h4>Price Breakdown</h4>
+                <div class="price-item">
+                    <span>{{ service.name }}:</span>
+                    <span>R{{ "%.2f"|format(staff_service.get_discounted_price()) }} <span class="fw-bold" style="color: purple;">SAVE 30%</span></span>
+                </div>
+                {% for addon in booking.booking_addons %}
+                <div class="price-item">
+                    <span>{{ addon.service.name }} (Add-on):</span>
+                    <span>R{{ "%.2f"|format(addon.price * 0.70) }} <span class="fw-bold" style="color: purple;">SAVE 30%</span></span>
+                </div>
+                {% endfor %}
+                <div class="price-item total-price">
+                    <span>Total Amount:</span>
+                    <span>R{{ "%.2f"|format(booking.get_total_price()) }} <span class="fw-bold" style="color: purple;">SAVE 30%</span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>This is an automated message from the Sucu booking system.</p>
+            <p>Booking ID: {{ booking.id }}</p>
+        </div>
+    </div>
+</body>
+</html> 

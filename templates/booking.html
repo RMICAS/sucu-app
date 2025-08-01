@@ -1,0 +1,827 @@
+{% extends "base.html" %}
+
+{% block title %}Book {{ service.name }} - Sucu{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<style>
+    /* Additional styling for step navigation */
+    .step.clickable {
+        cursor: pointer;
+    }
+    .step.clickable .step-number a {
+        color: #fff;
+        text-decoration: none;
+    }
+    .step:not(.clickable) {
+        cursor: not-allowed;
+        opacity: 0.7;
+    }
+    .step:not(.clickable) .step-number a {
+        pointer-events: none;
+        color: #fff;
+        text-decoration: none;
+    }
+    .step.completed .step-number {
+        background-color: #28a745;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="mb-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="{{ url_for('home') }}">Home</a></li>
+            <li class="breadcrumb-item"><a href="{{ url_for('services', category=service.category) }}">{{ service.category }}</a></li>
+            <li class="breadcrumb-item active">Book {{ service.name }}</li>
+        </ol>
+    </nav>
+    <h1 class="display-5">Book {{ service.name }}</h1>
+    <p class="lead">Complete your booking in three simple steps</p>
+</div>
+
+<div class="row">
+    <div class="col-lg-8">
+        <!-- Booking Steps -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <div class="booking-steps mb-4">
+                    <div class="d-flex justify-content-between">
+                        <div class="step active" id="step1">
+                            <div class="step-number"><a href="#step1">1</a></div>
+                            <div class="step-title">Choose Staff</div>
+                        </div>
+                        <div class="step" id="step2">
+                            <div class="step-number"><a href="#step2">2</a></div>
+                            <div class="step-title">Add Extra Items</div>
+                        </div>
+                        <div class="step" id="step3">
+                            <div class="step-number"><a href="#step3">3</a></div>
+                            <div class="step-title">Select Date & Time</div>
+                        </div>
+                        <div class="step" id="step4">
+                            <div class="step-number"><a href="#step4">4</a></div>
+                            <div class="step-title">Your Details</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 1: Staff Selection -->
+                <div class="booking-step-content" id="step1-content">
+                    <h5 class="mb-4">Select Your Preferred Staff Member</h5>
+                    <div class="row g-4">
+                        {% for staff_service in staff_services %}
+                        <div class="col-md-6">
+                            <div class="card staff-card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">{{ staff_service.staff.name }}</h5>
+                                    <p class="card-text text-muted">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star-half-alt text-warning"></i>
+                                    </p>
+                                    <p class="card-text">
+                                        <strong>Price:</strong> R{{ "%.2f"|format(staff_service.get_discounted_price()) }}
+                                        <span class="fw-bold" style="color: purple;">SAVE 30%</span>
+                                    </p>
+                                    <button class="btn btn-primary w-100 select-staff" 
+                                            data-staff-id="{{ staff_service.staff.id }}"
+                                            data-staff-name="{{ staff_service.staff.name }}"
+                                            data-price="{{ "%.2f"|format(staff_service.get_discounted_price()) }}">
+                                        Select
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <!-- Step 2: Add Extra Items -->
+                <div class="booking-step-content d-none" id="step2-content">
+                    <h5 class="mb-4">Add Extra Items to Your Appointment</h5>
+                    <p class="text-muted mb-3" style="color: #ff99c2;">Enhance your experience with these optional add-on services</p>
+                    <div id="addon-services-container" class="row g-3">
+                        <!-- Add-on services will be dynamically loaded here -->
+                    </div>
+                    <div class="text-center mt-4" id="no-addons-message" style="display: none;">
+                        <p class="text-muted">No additional items available for this service. You can proceed to the next step.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 3: Date & Time Selection -->
+                <div class="booking-step-content d-none" id="step3-content">
+                    <h5 class="mb-4">Choose Your Preferred Date & Time</h5>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Date</label>
+                            <input type="text" class="form-control" id="date-picker" placeholder="Select date">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Time</label>
+                            <select class="form-select" id="time-slot">
+                                <option value="">Select a date first</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Client Details -->
+                <div class="booking-step-content d-none" id="step4-content">
+                    <h5 class="mb-4">Enter Your Details</h5>
+                    <form id="booking-form" method="POST" action="{{ url_for('booking', service_id=service.id) }}">
+                        <input type="hidden" name="staff_id" id="selected-staff-id">
+                        <input type="hidden" name="date" id="selected-date-value">
+                        <input type="hidden" name="time" id="selected-time-value">
+                        <!-- Hidden fields for selected addons will be dynamically added -->
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">First Name</label>
+                                <input type="text" class="form-control" name="first_name" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" class="form-control" name="last_name" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" name="email" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control" name="phone" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Special Notes</label>
+                            <textarea class="form-control" name="notes" rows="3"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="policy-agreement" required>
+                                <label class="form-check-label" for="policy-agreement">
+                                    I agree to the <a href="#" data-bs-toggle="modal" data-bs-target="#policyModal">booking policy</a>
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="d-flex justify-content-between mt-4">
+                    <button class="btn btn-outline-primary" id="prev-step" style="display: none;">
+                        <i class="fas fa-arrow-left me-2"></i>Previous
+                    </button>
+                    <button class="btn btn-primary" id="next-step">
+                        Next<i class="fas fa-arrow-right ms-2"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Summary -->
+    <div class="col-lg-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Booking Summary</h5>
+                <div class="booking-summary">
+                    <div class="summary-item">
+                        <span class="summary-label">Service:</span>
+                        <span class="summary-value">{{ service.name }}</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Duration:</span>
+                        <span class="summary-value" id="service-duration">{{ service.duration|format_duration }}</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Staff:</span>
+                        <span class="summary-value" id="selected-staff">Not selected</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Date:</span>
+                        <span class="summary-value" id="selected-date">Not selected</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Time:</span>
+                        <span class="summary-value" id="selected-time">Not selected</span>
+                    </div>
+                    
+                    <!-- Add-ons Summary Section -->
+                    <div id="addons-summary" style="display: none;">
+                        <hr>
+                        <h6 class="mb-2">Add-on Services</h6>
+                        <div id="selected-addons-list">
+                            <!-- Selected add-ons will appear here -->
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    <div class="summary-item">
+                        <span class="summary-label">Total:</span>
+                        <span class="summary-value" id="total-price">R{{ "%.2f"|format(service.base_price) }}</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Total Duration:</span>
+                        <span class="summary-value" id="total-duration">{{ service.duration|format_duration }}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Booking Policy Modal -->
+<div class="modal fade" id="policyModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Booking Policy</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Cancellation Policy</h6>
+                <p>You can cancel or reschedule your appointment up to 24 hours before the scheduled time without any charge.</p>
+                
+                <h6>Late Arrival</h6>
+                <p>Please arrive 10 minutes before your appointment. Late arrivals may result in reduced service time.</p>
+                
+                <h6>No-Show Policy</h6>
+                <p>Failure to show up for your appointment may result in a cancellation fee.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary" data-bs-dismiss="modal">I Understand</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize date picker
+    const datePicker = flatpickr("#date-picker", {
+        minDate: "today",
+        disable: [
+            function(date) {
+                return (date.getDay() === 0 || date.getDay() === 6);
+            }
+        ],
+        onChange: function(selectedDates) {
+            loadTimeSlots(selectedDates[0]);
+            document.getElementById('selected-date-value').value = selectedDates[0].toISOString().split('T')[0];
+        }
+    });
+
+    // Step navigation
+    let currentStep = 1;
+    const totalSteps = 4;
+    const prevBtn = document.getElementById('prev-step');
+    const nextBtn = document.getElementById('next-step');
+    let highestStepVisited = 1; // Track the highest step the user has visited
+
+    function updateSteps() {
+        // Hide all steps
+        document.querySelectorAll('.booking-step-content').forEach(step => {
+            step.classList.add('d-none');
+        });
+        
+        // Show current step
+        document.getElementById(`step${currentStep}-content`).classList.remove('d-none');
+        
+        // Track highest step visited
+        highestStepVisited = Math.max(highestStepVisited, currentStep);
+        
+        // Update step indicators
+        document.querySelectorAll('.step').forEach((step, index) => {
+            const stepNum = index + 1;
+            if (stepNum < currentStep) {
+                step.classList.add('completed');
+                step.classList.remove('active');
+            } else if (stepNum === currentStep) {
+                step.classList.add('active');
+                step.classList.remove('completed');
+            } else {
+                step.classList.remove('active', 'completed');
+            }
+            
+            // Add clickable class to steps that can be navigated to
+            if (stepNum <= highestStepVisited) {
+                step.classList.add('clickable');
+            } else {
+                step.classList.remove('clickable');
+            }
+        });
+        
+        // Show/hide navigation buttons
+        if (currentStep > 1) {
+            prevBtn.style.display = 'block';
+        } else {
+            prevBtn.style.display = 'none';
+        }
+        
+        // Update next button text
+        nextBtn.innerHTML = currentStep === totalSteps ? 
+            'Complete Booking <i class="fas fa-check ms-2"></i>' : 
+            'Next <i class="fas fa-arrow-right ms-2"></i>';
+        
+        // DEBUG: Force load add-ons if we're on step 2
+        console.log('Current step:', currentStep);
+        if (currentStep === 2) {
+            console.log('Loading add-ons for step 2...');
+            setTimeout(function() {
+                loadAddOnServices();
+            }, 100); // Small delay to ensure DOM is ready
+        }
+    }
+
+    prevBtn.addEventListener('click', function() {
+        if (currentStep > 1) {
+            goToStep(currentStep - 1);
+        }
+    });
+
+    // Function to validate the current step
+    function validateStep(step) {
+        if (step === 1) {
+            // Check if staff is selected
+            if (!document.getElementById('selected-staff-id').value) {
+                alert('Please select a staff member to continue.');
+                return false;
+            }
+        } else if (step === 3) {
+            // Check if date and time are selected
+            if (!document.getElementById('date-picker').value || !document.getElementById('time-slot').value) {
+                alert('Please select both date and time to continue.');
+                return false;
+            }
+            
+            // Update hidden inputs with selected date and time
+            document.getElementById('selected-date-value').value = document.getElementById('date-picker').value;
+            document.getElementById('selected-time-value').value = document.getElementById('time-slot').value;
+        }
+        return true;
+    }
+    
+    // Function to handle step navigation
+    function goToStep(targetStep) {
+        // Validate current step before proceeding
+        if (targetStep > currentStep && !validateStep(currentStep)) {
+            return false;
+        }
+        
+        // Only allow navigation to steps that have been visited or the next step
+        if (targetStep <= highestStepVisited + 1) {
+            currentStep = targetStep;
+            updateSteps();
+            return true;
+        }
+        return false;
+    }
+    
+    // Add click event listeners to step numbers
+    document.querySelectorAll('.step').forEach((step, index) => {
+        const stepNum = index + 1;
+        step.querySelector('.step-number a').addEventListener('click', function(e) {
+            e.preventDefault();
+            goToStep(stepNum);
+        });
+    });
+    
+    nextBtn.addEventListener('click', function() {
+        // Validation for each step
+        if (!validateStep(currentStep)) {
+            return;
+        }
+
+        if (currentStep < totalSteps) {
+            currentStep++;
+            updateSteps();
+        } else {
+            // Make sure selected add-ons are included in the form
+            const form = document.getElementById('booking-form');
+            
+            // First clear any previously added addon inputs
+            document.querySelectorAll('input[name="addon_service"]').forEach(el => {
+                if (!el.checked) { // Don't remove checkboxes that are already in the DOM and checked
+                    el.remove();
+                }
+            });
+            
+            // Add each selected addon as a hidden input
+            document.querySelectorAll('.addon-checkbox:checked').forEach(checkbox => {
+                // The checkbox itself will be submitted if it's part of the form
+                // If not, we create a hidden input
+                if (!checkbox.closest('form')) {
+                    const input = document.createElement('input');
+                    input.type = 'hidden';
+                    input.name = 'addon_service';
+                    input.value = checkbox.value;
+                    form.appendChild(input);
+                }
+            });
+            
+            // Handle form submission
+            if (form.checkValidity()) {
+                // Check if all required data is present
+                const staffId = document.getElementById('selected-staff-id').value;
+                const date = document.getElementById('selected-date-value').value;
+                const time = document.getElementById('selected-time-value').value;
+                
+                if (!staffId || !date || !time) {
+                    alert('Please complete all steps before submitting.');
+                    return;
+                }
+                
+                form.submit();
+            } else {
+                form.reportValidity();
+            }
+        }
+    });
+
+    // Staff selection
+    document.querySelectorAll('.select-staff').forEach(button => {
+        button.addEventListener('click', function() {
+            const staffId = this.dataset.staffId;
+            const staffName = this.dataset.staffName;
+            const price = parseFloat(this.dataset.price);
+            
+            // Update hidden inputs and summary
+            document.getElementById('selected-staff-id').value = staffId;
+            document.getElementById('selected-staff').textContent = staffName;
+            document.getElementById('total-price').textContent = `R${price.toFixed(2)}`;
+            staffPrice = price; // Store staff price for later calculations
+            
+            // Move to next step - Extra items
+            goToStep(currentStep + 1);
+        });
+    });
+
+    // Add event listeners to addon checkboxes when they're created
+    document.addEventListener('click', function(e) {
+        if(e.target && e.target.classList.contains('addon-checkbox')) {
+            updateBookingSummary();
+        }
+    });
+
+    // Load and handle add-on services
+    let selectedAddons = [];
+    let basePrice = parseFloat('{{ service.base_price }}');
+    let baseDuration = parseInt('{{ service.duration }}');
+    let staffPrice = 0;
+    
+    // Function to load add-on services
+    function loadAddOnServices() {
+        // Only load if we're on step 2 (extra items) and have selected a staff member
+        const staffIdElement = document.getElementById('selected-staff-id');
+        if (currentStep !== 2 || !staffIdElement || !staffIdElement.value) {
+            console.log('Not loading add-ons - either not on step 2 or no staff selected');
+            return;
+        }
+        
+        const serviceId = '{{ service.id }}';
+        const staffId = staffIdElement.value;
+        console.log('Fetching add-ons for service ID:', serviceId, 'and staff ID:', staffId);
+        
+        // Use the new staff-specific endpoint
+        fetch(`/api/service/${serviceId}/staff/${staffId}/addons`)
+            .then(response => {
+                console.log('Add-ons API response status:', response.status);
+                if (!response.ok) {
+                    throw new Error('Failed to fetch add-ons');
+                }
+                return response.json();
+            })
+            .then(addons => {
+                console.log('Add-ons received:', addons);
+                const container = document.getElementById('addon-services-container');
+                // Clear previous content
+                container.innerHTML = '';
+                
+                if (!addons || addons.length === 0) {
+                    console.log('No add-ons found for this staff and service');
+                    document.getElementById('no-addons-message').style.display = 'block';
+                    return;
+                } else {
+                    console.log(`Found ${addons.length} add-ons for this staff`);
+                    document.getElementById('no-addons-message').style.display = 'none';
+                }
+                
+                // Add each addon to the container
+                addons.forEach(addon => {
+                    const addonCard = document.createElement('div');
+                    addonCard.className = 'col-md-6 mb-3';
+                    addonCard.innerHTML = `
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="form-check">
+                                    <input class="form-check-input addon-checkbox" type="checkbox" 
+                                           value="${addon.id}" id="addon-${addon.id}" name="addon_service">
+                                    <label class="form-check-label w-100" for="addon-${addon.id}">
+                                        <h6 class="mb-1">${addon.name}</h6>
+                                        <div class="d-flex justify-content-between small">
+                                            <span><i class="far fa-clock"></i> +${addon.duration} min</span>
+                                            <span class="text-primary">+R${addon.price.toFixed(2)}</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(addonCard);
+                });
+                
+                // Add event listeners to all addon checkboxes
+                document.querySelectorAll('.addon-checkbox').forEach(checkbox => {
+                    checkbox.addEventListener('change', updateBookingSummary);
+                });
+            })
+            .catch(error => {
+                console.error('Error loading add-ons:', error);
+            });
+    }
+
+    // Update booking summary with selected add-ons
+    function updateBookingSummary() {
+        // Get all selected add-ons
+        selectedAddons = [];
+        let totalPrice = staffPrice > 0 ? staffPrice : basePrice;
+        let totalDuration = baseDuration;
+        
+        // Clear previous add-ons list
+        const addonsList = document.getElementById('selected-addons-list');
+        addonsList.innerHTML = '';
+        
+        // Check if there are any selected add-ons
+        const selectedCheckboxes = document.querySelectorAll('.addon-checkbox:checked');
+        
+        if (selectedCheckboxes.length > 0) {
+            document.getElementById('addons-summary').style.display = 'block';
+            
+            // Collect data for each selected addon
+            selectedCheckboxes.forEach(checkbox => {
+                const addonId = checkbox.value;
+                const addonCard = checkbox.closest('.card');
+                const addonName = addonCard.querySelector('h6').textContent;
+                const addonDetails = addonCard.querySelector('.d-flex');
+                const durationText = addonDetails.querySelector('span:first-child').textContent;
+                const priceText = addonDetails.querySelector('span:last-child').textContent;
+                
+                // Extract numeric values
+                const duration = parseInt(durationText.match(/\d+/)[0]);
+                const price = parseFloat(priceText.replace('+R', ''));
+                
+                // Add to summary list
+                const addonItem = document.createElement('div');
+                addonItem.className = 'summary-item small';
+                addonItem.innerHTML = `
+                    <div class="d-flex justify-content-between">
+                        <span>${addonName}</span>
+                        <span>R${price.toFixed(2)}</span>
+                    </div>
+                    <div class="text-muted small">+${duration} minutes</div>
+                `;
+                addonsList.appendChild(addonItem);
+                
+                // Update totals
+                totalPrice += price;
+                totalDuration += duration;
+                
+                // Store for form submission
+                selectedAddons.push({
+                    id: addonId,
+                    name: addonName,
+                    duration: duration,
+                    price: price
+                });
+            });
+        } else {
+            document.getElementById('addons-summary').style.display = 'none';
+        }
+        
+        // Update total price and duration
+        document.getElementById('total-price').textContent = `R${totalPrice.toFixed(2)}`;
+        
+        // Format duration (hours and minutes)
+        let hours = Math.floor(totalDuration / 60);
+        let minutes = totalDuration % 60;
+        let durationText = '';
+        
+        if (hours > 0) {
+            durationText += `${hours} hour${hours > 1 ? 's' : ''}`;
+            if (minutes > 0) {
+                durationText += ` ${minutes} minute${minutes > 1 ? 's' : ''}`;
+            }
+        } else {
+            durationText = `${minutes} minute${minutes > 1 ? 's' : ''}`;
+        }
+        
+        document.getElementById('total-duration').textContent = durationText;
+    }
+
+    // Load time slots
+    function loadTimeSlots(date) {
+        const timeSlot = document.getElementById('time-slot');
+        timeSlot.innerHTML = '<option value="">Loading...</option>';
+
+        // Simulate loading time slots
+        setTimeout(() => {
+            const slots = [];
+            for (let hour = 9; hour <= 17; hour++) {
+                slots.push(`${hour}:00`);
+                slots.push(`${hour}:30`);
+            }
+
+            timeSlot.innerHTML = slots.map(slot => 
+                `<option value="${slot}">${slot}</option>`
+            ).join('');
+
+            // Update summary
+            document.getElementById('selected-date').textContent = date.toLocaleDateString();
+        }, 500);
+    }
+    
+    // Time slot selection
+    document.getElementById('time-slot').addEventListener('change', function() {
+        const selectedTime = this.value;
+        document.getElementById('selected-time').textContent = selectedTime;
+        document.getElementById('selected-time-value').value = selectedTime;
+    });
+
+    // Initialize steps
+    updateSteps();
+});
+</script>
+
+<style>
+body {
+    background-color: #000000;
+    color: #ff99c2;
+}
+.booking-steps {
+    position: relative;
+    padding: 20px 0;
+}
+
+.booking-steps::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--primary-color);
+    opacity: 0.3;
+    z-index: 1;
+}
+
+.step {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    background-color: var(--secondary-color);
+    padding: 0 15px;
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    opacity: 0.3;
+    color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 8px;
+    font-weight: bold;
+}
+
+.step.active .step-number {
+    background: var(--primary-color);
+    opacity: 1;
+    color: var(--secondary-color);
+}
+
+.step.completed .step-number {
+    background: var(--primary-color);
+    opacity: 0.8;
+    color: var(--secondary-color);
+}
+
+.step-title {
+    font-size: 0.875rem;
+    color: var(--primary-color);
+    opacity: 0.7;
+}
+
+.step.active .step-title {
+    color: var(--primary-color);
+    opacity: 1;
+    font-weight: bold;
+}
+
+.booking-summary {
+    background: var(--secondary-color);
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid var(--primary-color);
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.summary-label {
+    color: var(--primary-color);
+    opacity: 0.8;
+}
+
+.summary-value {
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.staff-card {
+    transition: transform 0.2s;
+    border: 1px solid var(--primary-color);
+}
+
+.staff-card:hover {
+    transform: translateY(-5px);
+}
+
+.staff-card .card-title {
+    color: #ffffff;
+}
+
+.staff-card .card-text {
+    color: #ffffff;
+    opacity: 0.8;
+}
+
+.staff-card .text-warning {
+    color: var(--primary-color) !important;
+}
+
+.flatpickr-calendar {
+    background: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.flatpickr-day {
+    color: var(--primary-color);
+}
+
+.flatpickr-day.selected {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.flatpickr-day:hover {
+    background: var(--primary-color);
+    opacity: 0.8;
+    color: var(--secondary-color);
+}
+
+.flatpickr-months .flatpickr-month {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.flatpickr-current-month .flatpickr-monthDropdown-months {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.flatpickr-weekday {
+    color: var(--primary-color);
+    opacity: 0.8;
+}
+
+hr {
+    border-color: var(--primary-color);
+    opacity: 0.3;
+}
+
+.text-muted, span, .text-primary {
+    color: #ff99c2 !important;
+}
+
+.step-number a {
+    color: white;
+    text-decoration: none; /* Optional: remove underline */
+}
+</style>
+{% endblock %} 

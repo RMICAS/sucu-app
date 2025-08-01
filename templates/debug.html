@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block title %}Database Debug Info{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="mb-4">Database Contents</h1>
+
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">Users ({{ data.users|length }})</h5>
+                </div>
+                <div class="card-body">
+                    {% if data.users %}
+                        <ul class="list-group">
+                        {% for user in data.users %}
+                            <li class="list-group-item">
+                                <strong>{{ user.name }}</strong><br>
+                                Email: {{ user.email }}<br>
+                                Phone: {{ user.phone }}
+                            </li>
+                        {% endfor %}
+                        </ul>
+                    {% else %}
+                        <p class="text-muted">No users found</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">Services ({{ data.services|length }})</h5>
+                </div>
+                <div class="card-body">
+                    {% if data.services %}
+                        <ul class="list-group">
+                        {% for service in data.services %}
+                            <li class="list-group-item">
+                                <strong>{{ service.name }}</strong><br>
+                                Category: {{ service.category }}<br>
+                                Duration: {{ service.duration|format_duration }}<br>
+                                Price: ${{ "%.2f"|format(service.base_price * 0.70) }} <span class="fw-bold" style="color: purple;">SAVE 30%</span>
+                            </li>
+                        {% endfor %}
+                        </ul>
+                    {% else %}
+                        <p class="text-muted">No services found</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">Staff ({{ data.staff|length }})</h5>
+                </div>
+                <div class="card-body">
+                    {% if data.staff %}
+                        <ul class="list-group">
+                        {% for staff in data.staff %}
+                            <li class="list-group-item">
+                                <strong>{{ staff.name }}</strong><br>
+                                Email: {{ staff.email }}
+                            </li>
+                        {% endfor %}
+                        </ul>
+                    {% else %}
+                        <p class="text-muted">No staff found</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">Staff Services ({{ data.staff_services|length }})</h5>
+                </div>
+                <div class="card-body">
+                    {% if data.staff_services %}
+                        <ul class="list-group">
+                        {% for ss in data.staff_services %}
+                            <li class="list-group-item">
+                                Staff ID: {{ ss.staff_id }}<br>
+                                Service ID: {{ ss.service_id }}<br>
+                                Price: ${{ "%.2f"|format(ss.price * 0.70) }} <span class="fw-bold" style="color: purple;">SAVE 30%</span>
+                            </li>
+                        {% endfor %}
+                        </ul>
+                    {% else %}
+                        <p class="text-muted">No staff services found</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">Bookings ({{ data.bookings|length }})</h5>
+                </div>
+                <div class="card-body">
+                    {% if data.bookings %}
+                        <ul class="list-group">
+                        {% for booking in data.bookings %}
+                            <li class="list-group-item">
+                                <strong>Booking #{{ booking.id }}</strong><br>
+                                User ID: {{ booking.user_id }}<br>
+                                Service ID: {{ booking.service_id }}<br>
+                                Staff ID: {{ booking.staff_id }}<br>
+                                Date: {{ booking.date }}<br>
+                                Time: {{ booking.start_time }} - {{ booking.end_time }}<br>
+                                Status: {{ booking.status }}
+                            </li>
+                        {% endfor %}
+                        </ul>
+                    {% else %}
+                        <p class="text-muted">No bookings found</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %} 
