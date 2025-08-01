@@ -1,11 +1,17 @@
-import importlib.util
 import os
 import sys
 
+# Add the application directory to the Python path
+INTERP = os.path.expanduser("/opt/alt/python39/bin/python")
+if sys.executable != INTERP:
+    os.execl(INTERP, INTERP, *sys.argv)
 
+# Add the current directory to the Python path
 sys.path.insert(0, os.path.dirname(__file__))
 
-spec = importlib.util.spec_from_file_location('wsgi', 'app.py')
-wsgi = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(wsgi)
-application = wsgi.app
+# Import the Flask app
+from app import app as application
+
+# For debugging (optional)
+if __name__ == "__main__":
+    application.run()
